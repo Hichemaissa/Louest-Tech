@@ -1,7 +1,7 @@
 'use strict';
 const form=document.getElementById('orderForm'),status=document.getElementById('orderStatus');
 document.querySelectorAll('[data-intent]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('intent').value=a.dataset.intent}));
-const whatsapp='https://wa.me/213795370257?text=';
+const whatsapp='https://wa.me/213549402642?text=';
 function makePayload(service,platform,intent,license,devices,name,notes){
  const safeServices=['Logiciels sur mesure','Applications mobiles'],intents=['Démonstration','Achat'],licenses=['Évaluation','Annuelle','Permanente','Durée personnalisée'];
  if(!safeServices.includes(service)||!['Windows','Android'].includes(platform)||!intents.includes(intent)||!licenses.includes(license)||!Number.isSafeInteger(devices)||devices<1||devices>100||!name.trim()||name.trim().length>80||notes.length>500)throw Error('Vérifiez les informations de votre demande.');
